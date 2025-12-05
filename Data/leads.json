@@ -16,5 +16,14 @@
     "ReuniaoMarcada": false,
     "CrmAtualizado": true,
     "HistoricoCompras": false
+  },
+  {
+    "Id": 3,
+    "Nome": "string",
+    "Email": "string",
+    "RespostaEmail": true,
+    "ReuniaoMarcada": true,
+    "CrmAtualizado": true,
+    "HistoricoCompras": true
   }
 ]
